@@ -37,6 +37,14 @@ rgpd-offshore-check answers.json --lang fr
 
 The package installs the `rgpd-offshore-check` command; from a clone, `python3 rgpd_offshore_check.py` works the same way.
 
+## Use via MCP (Claude, Cursor…)
+
+This checklist is also available locally to MCP-compatible AI assistants via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`gdpr_offshore_gap_report`):
+
+```sh
+claude mcp add kanibal-tools -- uvx kanibal-tools-mcp
+```
+
 ## Quick start
 
 ```sh
@@ -168,6 +176,14 @@ rgpd-offshore-check reponses.json --lang fr
 
 Le paquet installe la commande `rgpd-offshore-check` ; depuis un clone, `python3 rgpd_offshore_check.py` fonctionne de la même façon.
 
+## Utiliser via MCP (Claude, Cursor…)
+
+Cette checklist est également disponible localement dans les assistants IA compatibles MCP via [`kanibal-tools-mcp`](https://github.com/kanibal-studio/kanibal-tools-mcp) (`gdpr_offshore_gap_report`) :
+
+```sh
+claude mcp add kanibal-tools -- uvx kanibal-tools-mcp
+```
+
 ## Démarrage rapide
 
 ```sh
@@ -267,6 +283,7 @@ Article associé (français) : https://altavista360.com/blog/rgpd-externalisatio
 Created by ALTA VISTA360, S.L.U. (`kanibal-studio`).
 
 - [Altavista360](https://altavista360.com/)
+- [Altavista360 — Open-source tools](https://altavista360.com/outils/)
 - [Altavista Conseil](https://altavista-conseil.com/)
 - [Kanibal Studio](https://infos.kanibal-studio.com/)
 
